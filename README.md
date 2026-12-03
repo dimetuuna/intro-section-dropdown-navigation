@@ -54,6 +54,16 @@ style-guide.md   the challenge style guide
 - Challenge — https://www.frontendmentor.io/challenges/intro-section-with-dropdown-navigation-ryaPetHE5
 - Portfolio — https://dimetuuna.github.io/portfolio
 
+
+## Related projects
+
+More front-end work by [Pablo Bermejo](https://github.com/dimetuuna):
+
+- [Portfolio](https://github.com/dimetuuna/portfolio) — the bilingual Next.js site that presents this and every other project.
+- [Blog Preview Card](https://github.com/dimetuuna/blog-preview-card) — a blog card with hover and focus states in plain HTML and CSS.
+- [Weather App](https://github.com/dimetuuna/weather-app) — live forecasts with unit switching and geolocation.
+
+
 ## Author
 
 Built by [Pablo Bermejo](https://github.com/dimetuuna).
